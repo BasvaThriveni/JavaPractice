@@ -2,11 +2,17 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/Access Modifiers Assignment/Access Modifiers Assignment.iml" filepath="$PROJECT_DIR$/Access Modifiers Assignment/Access Modifiers Assignment.iml" />
       <module fileurl="file://$PROJECT_DIR$/Assignment Day 1/Assignment Day 1.iml" filepath="$PROJECT_DIR$/Assignment Day 1/Assignment Day 1.iml" />
       <module fileurl="file://$PROJECT_DIR$/Assignment Day 2/Assignment Day 2.iml" filepath="$PROJECT_DIR$/Assignment Day 2/Assignment Day 2.iml" />
       <module fileurl="file://$PROJECT_DIR$/Assignment Day 3/Assignment Day 3.iml" filepath="$PROJECT_DIR$/Assignment Day 3/Assignment Day 3.iml" />
       <module fileurl="file://$PROJECT_DIR$/Assignment Day 4/Assignment Day 4.iml" filepath="$PROJECT_DIR$/Assignment Day 4/Assignment Day 4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Assignment on ClassAndObjects/Assignment on ClassAndObjects.iml" filepath="$PROJECT_DIR$/Assignment on ClassAndObjects/Assignment on ClassAndObjects.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Assignment on Strings/Assignment on Strings.iml" filepath="$PROJECT_DIR$/Assignment on Strings/Assignment on Strings.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Assignment on methods/Assignment on methods.iml" filepath="$PROJECT_DIR$/Assignment on methods/Assignment on methods.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Final Project/Final Project.iml" filepath="$PROJECT_DIR$/Final Project/Final Project.iml" />
       <module fileurl="file://$PROJECT_DIR$/JavaPractice.iml" filepath="$PROJECT_DIR$/JavaPractice.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Strings/Strings.iml" filepath="$PROJECT_DIR$/Strings/Strings.iml" />
     </modules>
   </component>
 </project>
